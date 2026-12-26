@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://logovictorcool.github.io/destiny-2-loadout-optimizer/sitemap.xml
